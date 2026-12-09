@@ -1,0 +1,22 @@
+{
+    "status": "success",
+    "user": {
+        "id": 42,
+        "name": "Alex",
+        "active": true,
+        "orders": [
+            {
+                "id": 101,
+                "amount": 150
+            },
+            {
+                "id": 102,
+                "amount": 200
+            },
+            {
+                "id": 103,
+                "amount": 150
+            }
+        ]
+    }
+}
