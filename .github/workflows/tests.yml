@@ -98,3 +98,10 @@ jobs:
       - name: Check test result
         if: steps.pytest.outcome == 'failure'
         run: exit 1
+
+      - name: Verify allure-results
+        if: always()
+        run: |
+          echo "=== allure-results contents ==="
+          ls -la allure-results/ || echo "allure-results directory NOT FOUND"
+          find allure-results -name "*-result.json" 2>/dev/null | wc -l
